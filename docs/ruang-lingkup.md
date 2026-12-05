@@ -43,4 +43,9 @@ Berikut fitur yang belum dikembangkan pada rilis awal KantinKita:
 
 
 Pengembangan KantinKita difokuskan pada pengelolaan transaksi, preorder, menu, stok, dan laporan penjualan di lingkungan kantin. Fitur di luar lingkup dapat dipertimbangkan untuk pengembangan berikutnya.
+## 4. Alasan Fitur di Luar Lingkup
+
+
+
+Fitur layanan antar ke rumah belum dimasukkan dalam rilis awal karena KantinKita difokuskan pada transaksi dan preorder di lingkungan kantin. Layanan pengantaran membutuhkan pengelolaan kurir, alamat tujuan, dan proses pengiriman tersendiri sehingga dapat dikembangkan pada tahap berikutnya.
 
